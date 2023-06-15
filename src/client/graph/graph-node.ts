@@ -102,7 +102,7 @@ export class TGGraphNode
 
         if (opts)
         {
-            data.opts = opts;
+            data.options = opts;
         }
 
         this._endCurQuery = this._graph.get(data);
